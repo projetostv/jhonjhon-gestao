@@ -10,7 +10,7 @@
 window.JJ_GESTAO = {
   config: {
     nome: "JHONJHON DUZCORTE",
-    sitePublico: "https://tonyvarley.github.io/jhonjhon-duzcorte/",
+    sitePublico: "https://projetostv.github.io/jhonjhon-duzcorte/",
     horario: {
       "diasFechados": [
             0
